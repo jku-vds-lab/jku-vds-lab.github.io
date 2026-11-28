@@ -54,7 +54,7 @@ preprint: https://arxiv.org/abs/1804.03261 # here you can put all preprint links
 
 # Links to a project hosted on VDL, or else externally on your own site
 project: 
-external-project: http://juniper.sci.utah.edu/
+external-project: 
 
 # The reference to the video entry
 video: 2018_infovis_juniper_video
