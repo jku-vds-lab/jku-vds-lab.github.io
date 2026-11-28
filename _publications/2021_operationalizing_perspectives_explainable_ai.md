@@ -40,7 +40,7 @@ image_large: 2021_operationalizing_perspectives_explainable_ai_teaser.png
 # - streit # .md file exists for this person
 # - Max Mustermann # there is no .md file for this person.
 authors:
-- Uphol Ehsan
+- Upol Ehsan
 - Philipp Wintersberger
 - Q. Vera Liao
 - Martina Mara

@@ -125,7 +125,7 @@
   type: invited talk
 
 - author: streit 
-  title: "Leveraging Provenance for Storytelling, Reproducibility, and Meta-Analysisn"
+  title: "Leveraging Provenance for Storytelling, Reproducibility, and Meta-Analyses"
   event: Central European Seminar on Computer Graphics (CESCG)
   date: 2020-05-04
   location: virtual event
@@ -512,7 +512,7 @@
 - author: streit 
   title: Model-Driven Design for the Visual Analysis of Heterogeneous Data
   event: IEEE VisWeek, Special TVCG Session
-  date: 2011-27-10
+  date: 2011-10-27
   location: Providence, RI, USA
   type: Paper Presentation
 
