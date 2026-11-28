@@ -67,12 +67,6 @@ supplements:
 - name: Dashboard Onboarding Supplements
   abslink: https://osf.io/zsb5a/
   linksym: true
-- name: EuroVis Slides (PPTX)
-  abslink: 2022_eurovis_dhanoa.pptx
-  linksym: true
-- name: EuroVis Slides (PPTX)
-  abslink: 2022_eurovis_dhanoa.pdf
-  linksym: true  
 
 #- name: General UpSet
 #  # use link instead of abslink if you want to link to the master directory
