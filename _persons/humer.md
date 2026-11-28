@@ -15,7 +15,7 @@ location: "Johannes Kepler University Linz<br />
 phone: "+43 732 2468 6638"
 twitter:
 github: "ginihumer"
-google_scholar: https://scholar.google.com/citations?user=YOHHiKoAAAAJ&hl=en
+google_scholar: "YOHHiKoAAAAJ"
 linkedin: "christina-humer-33013a316"
 cv: 
 
