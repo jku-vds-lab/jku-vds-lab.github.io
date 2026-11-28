@@ -81,7 +81,7 @@ award:
 project:
 
 # Use this if you have an external project website e.g. https://ordino.caleydoapp.org/
-external-project: https://cime-demo.jku-vds-lab.at/
+external-project: https://www.datavisyn.io/products/ordino
 
 # (deprecated)
 # # The key of the video .md file (in _videos subfolder)

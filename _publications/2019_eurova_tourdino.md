@@ -57,7 +57,7 @@ preprint_server:
 
 # Links to a project hosted on VDL, or else externally on your own site
 project:
-external-project: https://tourdino.caleydoapp.org/
+external-project: https://www.datavisyn.io/products/ordino
 
 # The reference to the video entry
 video: 2019_eurova_tourdino_video

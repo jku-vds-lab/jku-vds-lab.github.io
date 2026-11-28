@@ -53,7 +53,7 @@ award:
 #project: coral
 
 # Use this if you have an external project website
-external-project: https://coral.caleydoapp.org
+external-project: https://www.datavisyn.io/products/
 preprint: https://www.biorxiv.org/content/10.1101/2021.05.26.445802 # here you can put all preprint links (arxiv.org, osf.io,...)
 
 # The reference to the video entry (DEPRECATED)
