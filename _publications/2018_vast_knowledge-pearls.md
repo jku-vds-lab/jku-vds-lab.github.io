@@ -55,7 +55,7 @@ preprint_server:
 
 # Links to a project hosted on VDL, or else externally on your own site
 project: 
-external-project: http://knowledge-pearls.caleydo.org/
+external-project: 
 
 # The reference to the video entry
 video: 2018_vast_knowledge-pearls_video
