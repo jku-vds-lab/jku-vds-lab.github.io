@@ -32,7 +32,7 @@ bib:
 
 award: EuroVis 2012 3rd Best Paper Award
 
-website: http://stratomex.caleydo.org
+website: https://jku-vds-lab.at/tools/stratomex/
 
 video: 2012_eurovis_stratomex_video
 preview-video: 
